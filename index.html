@@ -1,0 +1,1549 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WikiAlbums</title>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600;700&family=Playfair+Display:wght@700;800&family=Source+Serif+Pro:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="collection.css">
+</head>
+<body>
+    <header>
+        <h1 class="site-title">WikiAlbums</h1>
+        <p class="site-subtitle">Album information archive</p>
+        <div class="genre-filter">
+            <span class="filter-label">Browse by genre:</span>
+            <div class="genre-tags">
+                <button class="genre-tag active" data-genre="all">All Albums</button>
+                <button class="genre-tag" data-genre="progressive">Progressive Rock</button>
+                <button class="genre-tag" data-genre="indie">Indie</button>
+                <button class="genre-tag" data-genre="folk">Folk</button>
+                <button class="genre-tag" data-genre="rock">Rock</button>
+                <button class="genre-tag" data-genre="dream">Dream Pop</button>
+                <button class="genre-tag" data-genre="electronic">Electronic</button>
+            </div>
+        </div>
+    </header>
+    <section class="albums-section">
+        <h2 class="section-title">Featured Albums</h2>
+        
+        <div class="albums-grid">
+            <div class="album-card" data-album="aeroplane" data-genres="indie,folk">
+                <img src="Album Covers/cAeroplane over the sea.jpg" alt="In the Aeroplane Over the Sea" class="collapsed-cover">
+                <div class="album-overlay">
+                    <button class="view-info-btn" onclick="toggleAlbum('aeroplane')">
+                        <i class="fas fa-info-circle"></i> View Details
+                    </button>
+                </div>
+                
+                <button class="close-album-btn" onclick="toggleAlbum('aeroplane')">
+                    <i class="fas fa-times"></i>
+                </button>
+                
+                <div class="album-info">
+                    <div class="album-header">
+                        <h2 class="album-title">In the Aeroplane Over the Sea</h2>
+                        <p class="album-artist">Neutral Milk Hotel</p>
+                        <div class="album-genres">
+                            <span class="genre-badge">Indie Folk</span>
+                            <span class="genre-badge">Lo-fi</span>
+                        </div>
+                    </div>
+                    
+                    <div class="album-meta">
+                        <div class="meta-item">
+                            <div class="meta-label">Released</div>
+                            <div class="meta-value">February 10, 1998</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Label</div>
+                            <div class="meta-value">Merge Records</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Runtime</div>
+                            <div class="meta-value">39:55</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Rating</div>
+                            <div class="meta-value">4.5/5</div>
+                        </div>
+                    </div>
+                    
+                    <div class="album-description">
+                        <p><strong>About the Album:</strong> Neutral Milk Hotel's sophomore album is a lo-fi masterpiece that blends surrealist poetry with raw emotional intensity. Recorded at Pet Sounds Studio in Denver, the album features unconventional instrumentation including singing saws, flugelhorns, and distorted acoustic guitars.</p>
+                        
+                        <p><strong>Standout Tracks:</strong> The epic "Oh Comely" (recorded in one complete take), the haunting title track "In the Aeroplane Over the Sea," and the energetic "Holland, 1945" which juxtaposes upbeat melodies with Holocaust imagery.</p>
+                        
+                        <p><strong>Interesting Fact:</strong> The entire album was recorded in just two weeks. Jeff Mangum was reportedly so exhausted after recording "Oh Comely" (an 8-minute track done in one take) that he had to lie down on the studio floor afterwards, unaware the recording was still running.</p>
+                    </div>
+                </div>
+                
+                <div class="album-cover-container">
+                    <img src="Album Covers/cAeroplane over the sea.jpg" alt="In the Aeroplane Over the Sea" class="expanded-cover">
+                </div>
+                
+                <div class="track-listing">
+                    <h4>Track Listing</h4>
+                    <ol>
+                        <li>The King of Carrot Flowers Pt. One (2:00)</li>
+                        <li>The King of Carrot Flowers Pts. Two & Three (3:06)</li>
+                        <li>In the Aeroplane Over the Sea (3:22)</li>
+                        <li>Two-Headed Boy (4:26)</li>
+                        <li>The Fool (1:53)</li>
+                        <li>Holland, 1945 (3:12)</li>
+                        <li>Communist Daughter (1:57)</li>
+                        <li>Oh Comely (8:18)</li>
+                        <li>Ghost (4:08)</li>
+                        <li>[untitled] (2:16)</li>
+                        <li>Two-Headed Boy Pt. Two (5:13)</li>
+                    </ol>
+                </div>
+            </div>
+            <div class="album-card" data-album="crimson" data-genres="progressive,rock">
+                <img src="Album Covers/cCourt of the crimson king.jpg" alt="In the Court of the Crimson King" class="collapsed-cover">
+                <div class="album-overlay">
+                    <button class="view-info-btn" onclick="toggleAlbum('crimson')">
+                        <i class="fas fa-info-circle"></i> View Details
+                    </button>
+                </div>
+                
+                <button class="close-album-btn" onclick="toggleAlbum('crimson')">
+                    <i class="fas fa-times"></i>
+                </button>
+                
+                <div class="album-info">
+                    <div class="album-header">
+                        <h2 class="album-title">In the Court of the Crimson King</h2>
+                        <p class="album-artist">King Crimson</p>
+                        <div class="album-genres">
+                            <span class="genre-badge">Progressive Rock</span>
+                            <span class="genre-badge">Art Rock</span>
+                        </div>
+                    </div>
+                    
+                    <div class="album-meta">
+                        <div class="meta-item">
+                            <div class="meta-label">Released</div>
+                            <div class="meta-value">October 10, 1969</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Label</div>
+                            <div class="meta-value">Island • Atlantic</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Runtime</div>
+                            <div class="meta-value">43:52</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Rating</div>
+                            <div class="meta-value">4.5/5</div>
+                        </div>
+                    </div>
+                    
+                    <div class="album-description">
+                        <p><strong>About the Album:</strong> King Crimson's debut album is widely considered the first true progressive rock album, blending classical, jazz, and psychedelic influences. The iconic cover art by Barry Godber (who died shortly after its completion) features the "schizoid man" face that became synonymous with the band.</p>
+                        
+                        <p><strong>Standout Tracks:</strong> The aggressive opener "21st Century Schizoid Man," the melancholic "Epitaph" with its apocalyptic lyrics, and the epic title track "The Court of the Crimson King" which builds to a dramatic climax.</p>
+                        
+                        <p><strong>Interesting Fact:</strong> The album was recorded in just one week at Wessex Sound Studios in London. At their debut concert in Hyde Park opening for the Rolling Stones, they played "21st Century Schizoid Man" to 500,000 people - many of whom reportedly fled the park due to the intensity of the music.</p>
+                    </div>
+                </div>
+                
+                <div class="album-cover-container">
+                    <img src="Album Covers/cCourt of the crimson king.jpg" alt="In the Court of the Crimson King" class="expanded-cover">
+                </div>
+                
+                <div class="track-listing">
+                    <h4>Track Listing</h4>
+                    <ol>
+                        <li>21st Century Schizoid Man (7:20)</li>
+                        <li>I Talk to the Wind (6:04)</li>
+                        <li>Epitaph (8:47)</li>
+                        <li>Moonchild (12:12)</li>
+                        <li>The Court of the Crimson King (9:25)</li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="album-card" data-album="mirage" data-genres="progressive">
+                <img src="Album Covers/mirage.jpeg" alt="Mirage" class="collapsed-cover">
+                <div class="album-overlay">
+                    <button class="view-info-btn" onclick="toggleAlbum('mirage')">
+                        <i class="fas fa-info-circle"></i> View Details
+                    </button>
+                </div>
+                
+                <button class="close-album-btn" onclick="toggleAlbum('mirage')">
+                    <i class="fas fa-times"></i>
+                </button>
+                
+                <div class="album-info">
+                    <div class="album-header">
+                        <h2 class="album-title">Mirage</h2>
+                        <p class="album-artist">Camel</p>
+                        <div class="album-genres">
+                            <span class="genre-badge">Progressive Rock</span>
+                        </div>
+                    </div>
+                    
+                    <div class="album-meta">
+                        <div class="meta-item">
+                            <div class="meta-label">Released</div>
+                            <div class="meta-value">March 1, 1974</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Label</div>
+                            <div class="meta-value">Deram Records</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Runtime</div>
+                            <div class="meta-value">31:10</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Rating</div>
+                            <div class="meta-value">4.0/5</div>
+                        </div>
+                    </div>
+                    
+                    <div class="album-description">
+                        <p><strong>About the Album:</strong> Camel's second studio album, Mirage, is a landmark in progressive rock, featuring complex compositions and atmospheric soundscapes. The album blends elements of jazz, folk, and classical music into a cohesive whole.</p>
+                        
+                        <p><strong>Standout Tracks:</strong> The epic "Lady Fantasy" with its multi-part structure, the atmospheric "The White Rider" inspired by Lord of the Rings, and the instrumental showcase "Supertwister."</p>
+                        
+                        <p><strong>Interesting Fact:</strong> The album was recorded at Morgan Studios in London with limited studio time, forcing the band to work efficiently. "Lady Fantasy" was originally much longer but had to be edited down to fit on vinyl.</p>
+                    </div>
+                </div>
+                
+                <div class="album-cover-container">
+                    <img src="Album Covers/mirage.jpeg" alt="Mirage" class="expanded-cover">
+                </div>
+                
+                <div class="track-listing">
+                    <h4>Track Listing</h4>
+                    <ol>
+                        <li>Freefall (5:50)</li>
+                        <li>Supertwister (3:19)</li>
+                        <li>The White Rider (9:16)</li>
+                        <li>Lady Fantasy (12:45)</li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="album-card" data-album="pinkmoon" data-genres="folk">
+                <img src="Album Covers/pink moon.jpg" alt="Pink Moon" class="collapsed-cover">
+                <div class="album-overlay">
+                    <button class="view-info-btn" onclick="toggleAlbum('pinkmoon')">
+                        <i class="fas fa-info-circle"></i> View Details
+                    </button>
+                </div>
+                
+                <button class="close-album-btn" onclick="toggleAlbum('pinkmoon')">
+                    <i class="fas fa-times"></i>
+                </button>
+                
+                <div class="album-info">
+                    <div class="album-header">
+                        <h2 class="album-title">Pink Moon</h2>
+                        <p class="album-artist">Nick Drake</p>
+                        <div class="album-genres">
+                            <span class="genre-badge">Folk</span>
+                            <span class="genre-badge">Singer-Songwriter</span>
+                        </div>
+                    </div>
+                    
+                    <div class="album-meta">
+                        <div class="meta-item">
+                            <div class="meta-label">Released</div>
+                            <div class="meta-value">February 25, 1972</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Label</div>
+                            <div class="meta-value">Island Records</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Runtime</div>
+                            <div class="meta-value">28:23</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Rating</div>
+                            <div class="meta-value">4.5/5</div>
+                        </div>
+                    </div>
+                    
+                    <div class="album-description">
+                        <p><strong>About the Album:</strong> Nick Drake's third and final studio album is a sparse, intimate recording featuring just his voice and acoustic guitar. At only 28 minutes long, it's a concise masterpiece of melancholy and beauty.</p>
+                        
+                        <p><strong>Standout Tracks:</strong> The haunting title track "Pink Moon," the delicate "Place to Be," and the atmospheric "Things Behind the Sun."</p>
+                        
+                        <p><strong>Interesting Fact:</strong> The entire album was recorded in just two midnight sessions at Sound Techniques studio in London. Drake reportedly recorded the basic tracks and then left the master tapes on the reception desk at Island Records without speaking to anyone.</p>
+                    </div>
+                </div>
+                
+                <div class="album-cover-container">
+                    <img src="Album Covers/pink moon.jpg" alt="Pink Moon" class="expanded-cover">
+                </div>
+                
+                <div class="track-listing">
+                    <h4>Track Listing</h4>
+                    <ol>
+                        <li>Pink Moon (2:04)</li>
+                        <li>Place to Be (2:42)</li>
+                        <li>Road (2:01)</li>
+                        <li>Which Will (3:36)</li>
+                        <li>Horn (1:22)</li>
+                        <li>Things Behind the Sun (3:56)</li>
+                        <li>Know (2:25)</li>
+                        <li>Parasite (3:35)</li>
+                        <li>Free Ride (3:06)</li>
+                        <li>Harvest Breed (1:37)</li>
+                        <li>From the Morning (2:30)</li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="album-card" data-album="animals" data-genres="progressive,rock">
+                <img src="Album Covers/cAnimals.jpg" alt="Animals" class="collapsed-cover">
+                <div class="album-overlay">
+                    <button class="view-info-btn" onclick="toggleAlbum('animals')">
+                        <i class="fas fa-info-circle"></i> View Details
+                    </button>
+                </div>
+                
+                <button class="close-album-btn" onclick="toggleAlbum('animals')">
+                    <i class="fas fa-times"></i>
+                </button>
+                
+                <div class="album-info">
+                    <div class="album-header">
+                        <h2 class="album-title">Animals</h2>
+                        <p class="album-artist">Pink Floyd</p>
+                        <div class="album-genres">
+                            <span class="genre-badge">Progressive Rock</span>
+                            <span class="genre-badge">Art Rock</span>
+                        </div>
+                    </div>
+                    
+                    <div class="album-meta">
+                        <div class="meta-item">
+                            <div class="meta-label">Released</div>
+                            <div class="meta-value">January 21, 1977</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Label</div>
+                            <div class="meta-value">Harvest • Columbia</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Runtime</div>
+                            <div class="meta-value">41:46</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Rating</div>
+                            <div class="meta-value">4.5/5</div>
+                        </div>
+                    </div>
+                    
+                    <div class="album-description">
+                        <p><strong>About the Album:</strong> Pink Floyd's tenth studio album is a scathing critique of British society using George Orwell's "Animal Farm" as allegory. The album divides society into pigs (the powerful), dogs (the aggressive), and sheep (the mindless masses). It's notably darker and more guitar-driven than their previous work.</p>
+                        
+                        <p><strong>Standout Tracks:</strong> The 17-minute epic "Dogs" featuring one of David Gilmour's greatest guitar solos, the funky yet sinister "Pigs (Three Different Ones)," and the bookending acoustic pieces "Pigs on the Wing."</p>
+                        
+                        <p><strong>Interesting Fact:</strong> The album cover photo was taken at Battersea Power Station with a 40-foot inflatable pig. During the shoot, the pig broke loose and floated into Heathrow Airport's flight path, causing airport delays. The band had to reshoot without the pig and later superimposed it onto the final image.</p>
+                    </div>
+                </div>
+                
+                <div class="album-cover-container">
+                    <img src="Album Covers/cAnimals.jpg" alt="Animals" class="expanded-cover">
+                </div>
+                
+                <div class="track-listing">
+                    <h4>Track Listing</h4>
+                    <ol>
+                        <li>Pigs on the Wing (Part One) (1:24)</li>
+                        <li>Dogs (17:06)</li>
+                        <li>Pigs (Three Different Ones) (11:28)</li>
+                        <li>Sheep (10:20)</li>
+                        <li>Pigs on the Wing (Part Two) (1:28)</li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="album-card" data-album="michigan" data-genres="indie,folk">
+                <img src="Album Covers/cMichigan.jpg" alt="Michigan" class="collapsed-cover">
+                <div class="album-overlay">
+                    <button class="view-info-btn" onclick="toggleAlbum('michigan')">
+                        <i class="fas fa-info-circle"></i> View Details
+                    </button>
+                </div>
+                
+                <button class="close-album-btn" onclick="toggleAlbum('michigan')">
+                    <i class="fas fa-times"></i>
+                </button>
+                
+                <div class="album-info">
+                    <div class="album-header">
+                        <h2 class="album-title">Michigan</h2>
+                        <p class="album-artist">Sufjan Stevens</p>
+                        <div class="album-genres">
+                            <span class="genre-badge">Indie Folk</span>
+                            <span class="genre-badge">Chamber Pop</span>
+                        </div>
+                    </div>
+                    
+                    <div class="album-meta">
+                        <div class="meta-item">
+                            <div class="meta-label">Released</div>
+                            <div class="meta-value">July 1, 2003</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Label</div>
+                            <div class="meta-value">Asthmatic Kitty</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Runtime</div>
+                            <div class="meta-value">66:27</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Rating</div>
+                            <div class="meta-value">4.0/5</div>
+                        </div>
+                    </div>
+                    
+                    <div class="album-description">
+                        <p><strong>About the Album:</strong> The first installment in Sufjan Stevens' ambitious (and ultimately abandoned) "50 States Project," "Michigan" blends folk storytelling with orchestral arrangements to paint a portrait of the state's landscapes, industries, and people. The album features over 20 instruments played primarily by Stevens himself.</p>
+                        
+                        <p><strong>Standout Tracks:</strong> The heartbreaking "Romulus" about his mother, the anthemic "Detroit, Lift Up Your Weary Head!," and the tender "For the Widows in Paradise, For the Fatherless in Ypsilanti."</p>
+                        
+                        <p><strong>Interesting Fact:</strong> Stevens recorded most of the album alone in his New York apartment, playing nearly all the instruments himself. The album's release was accompanied by an elaborate tour where Stevens and his band dressed as cheerleaders with giant "S-U-F-J-A-N" letters on their sweaters. The "50 States Project" was more of a promotional concept than a serious plan - Stevens later admitted he never intended to actually record 50 albums.</p>
+                    </div>
+                </div>
+                
+                <div class="album-cover-container">
+                    <img src="Album Covers/cMichigan.jpg" alt="Michigan" class="expanded-cover">
+                </div>
+                
+                <div class="track-listing">
+                    <h4>Track Listing</h4>
+                    <ol>
+                        <li>Flint (For the Unemployed and Underpaid) (4:40)</li>
+                        <li>All Good Naysayers, Speak Up! Or Forever Hold Your Peace! (4:33)</li>
+                        <li>For the Widows in Paradise, For the Fatherless in Ypsilanti (3:56)</li>
+                        <li>Say Yes! to Michigan! (1:18)</li>
+                        <li>The Upper Peninsula (3:23)</li>
+                        <li>Tahquamenon Falls (2:15)</li>
+                        <li>Holland (3:26)</li>
+                        <li>Detroit, Lift Up Your Weary Head! (Rebuild! Restore! Reconsider!) (8:27)</li>
+                        <li>Romulus (4:41)</li>
+                        <li>Alanson, Crooked River (1:28)</li>
+                        <li>Sleeping Bear, Sault Ste. Marie (3:19)</li>
+                        <li>They Also Mourn Who Do Not Wear Black (For the Homeless in Muskegon) (6:21)</li>
+                        <li>Oh God, Where Are You Now? (In Pickerel Lake? Pigeon? Marquette? Mackinaw?) (9:22)</li>
+                        <li>Redford (For Yia-Yia & Pappou) (3:00)</li>
+                        <li>Vito's Ordination Song (7:06)</li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="album-card" data-album="longseason" data-genres="dream,progressive">
+                <img src="Album Covers/long season.jpg" alt="Long Season" class="collapsed-cover">
+                <div class="album-overlay">
+                    <button class="view-info-btn" onclick="toggleAlbum('longseason')">
+                        <i class="fas fa-info-circle"></i> View Details
+                    </button>
+                </div>
+                
+                <button class="close-album-btn" onclick="toggleAlbum('longseason')">
+                    <i class="fas fa-times"></i>
+                </button>
+                
+                <div class="album-info">
+                    <div class="album-header">
+                        <h2 class="album-title">Long Season</h2>
+                        <p class="album-artist">Fishmans</p>
+                        <div class="album-genres">
+                            <span class="genre-badge">Dream Pop</span>
+                            <span class="genre-badge">Dub</span>
+                            <span class="genre-badge">Progressive Rock</span>
+                        </div>
+                    </div>
+                    
+                    <div class="album-meta">
+                        <div class="meta-item">
+                            <div class="meta-label">Released</div>
+                            <div class="meta-value">December 1, 1996</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Label</div>
+                            <div class="meta-value">Polydor</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Runtime</div>
+                            <div class="meta-value">35:08</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Rating</div>
+                            <div class="meta-value">4.5/5</div>
+                        </div>
+                    </div>
+                    
+                    <div class="album-description">
+                        <p><strong>About the Album:</strong> Fishmans' final studio album is a single 35-minute track that blends dream pop, dub, and progressive rock into a seamless, hypnotic journey. The album was recorded live in the studio with minimal overdubs.</p>
+                        
+                        <p><strong>Standout Tracks:</strong> The entire album is one continuous piece, but notable sections include the dreamy opening, the dub-inflected middle section, and the cathartic climax.</p>
+                        
+                        <p><strong>Interesting Fact:</strong> The album was recorded in just one day at Onkio Haus in Tokyo. The band played the entire piece live in the studio, with only minor vocal and keyboard overdubs added later. The album has gained a cult following internationally despite minimal promotion outside Japan.</p>
+                    </div>
+                </div>
+                
+                <div class="album-cover-container">
+                    <img src="Album Covers/long season.jpg" alt="Long Season" class="expanded-cover">
+                </div>
+                
+                <div class="track-listing">
+                    <h4>Track Listing</h4>
+                    <ol>
+                        <li>Long Season (35:08)</li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="album-card" data-album="abbeyroad" data-genres="rock">
+                <img src="Album Covers/abbey road.jpg" alt="Abbey Road" class="collapsed-cover">
+                <div class="album-overlay">
+                    <button class="view-info-btn" onclick="toggleAlbum('abbeyroad')">
+                        <i class="fas fa-info-circle"></i> View Details
+                    </button>
+                </div>
+                
+                <button class="close-album-btn" onclick="toggleAlbum('abbeyroad')">
+                    <i class="fas fa-times"></i>
+                </button>
+                
+                <div class="album-info">
+                    <div class="album-header">
+                        <h2 class="album-title">Abbey Road</h2>
+                        <p class="album-artist">The Beatles</p>
+                        <div class="album-genres">
+                            <span class="genre-badge">Rock</span>
+                            <span class="genre-badge">Pop</span>
+                        </div>
+                    </div>
+                    
+                    <div class="album-meta">
+                        <div class="meta-item">
+                            <div class="meta-label">Released</div>
+                            <div class="meta-value">September 26, 1969</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Label</div>
+                            <div class="meta-value">Apple Records</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Runtime</div>
+                            <div class="meta-value">47:23</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Rating</div>
+                            <div class="meta-value">4.5/5</div>
+                        </div>
+                    </div>
+                    
+                    <div class="album-description">
+                        <p><strong>About the Album:</strong> The Beatles' eleventh studio album, recorded as the band was disintegrating, features some of their most sophisticated production and songwriting. The iconic cover photo of the band crossing Abbey Road has become one of the most famous album covers in history.</p>
+                        
+                        <p><strong>Standout Tracks:</strong> The epic medley on Side 2, "Come Together" with its swampy groove, "Something" (often called George Harrison's finest composition), and "Here Comes the Sun" with its optimistic melody.</p>
+                        
+                        <p><strong>Interesting Fact:</strong> The album was nearly called "Everest" after the cigarette brand smoked by engineer Geoff Emerick. The cover photo was taken at 11:35 AM on August 8, 1969, by photographer Iain Macmillan who stood on a ladder in the middle of the street while a policeman held up traffic.</p>
+                    </div>
+                </div>
+                
+                <div class="album-cover-container">
+                    <img src="Album Covers/abbey road.jpg" alt="Abbey Road" class="expanded-cover">
+                </div>
+                
+                <div class="track-listing">
+                    <h4>Track Listing</h4>
+                    <ol>
+                        <li>Come Together (4:20)</li>
+                        <li>Something (3:03)</li>
+                        <li>Maxwell's Silver Hammer (3:27)</li>
+                        <li>Oh! Darling (3:26)</li>
+                        <li>Octopus's Garden (2:51)</li>
+                        <li>I Want You (She's So Heavy) (7:47)</li>
+                        <li>Here Comes the Sun (3:05)</li>
+                        <li>Because (2:45)</li>
+                        <li>You Never Give Me Your Money (4:02)</li>
+                        <li>Sun King (2:26)</li>
+                        <li>Mean Mr. Mustard (1:06)</li>
+                        <li>Polythene Pam (1:12)</li>
+                        <li>She Came In Through the Bathroom Window (1:57)</li>
+                        <li>Golden Slumbers (1:31)</li>
+                        <li>Carry That Weight (1:36)</li>
+                        <li>The End (2:05)</li>
+                        <li>Her Majesty (0:23)</li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="album-card" data-album="heaven" data-genres="dream">
+                <img src="Album Covers/cHeaven or las vegas.jpg" alt="Heaven or Las Vegas" class="collapsed-cover">
+                <div class="album-overlay">
+                    <button class="view-info-btn" onclick="toggleAlbum('heaven')">
+                        <i class="fas fa-info-circle"></i> View Details
+                    </button>
+                </div>
+                
+                <button class="close-album-btn" onclick="toggleAlbum('heaven')">
+                    <i class="fas fa-times"></i>
+                </button>
+                
+                <div class="album-info">
+                    <div class="album-header">
+                        <h2 class="album-title">Heaven or Las Vegas</h2>
+                        <p class="album-artist">Cocteau Twins</p>
+                        <div class="album-genres">
+                            <span class="genre-badge">Dream Pop</span>
+                            <span class="genre-badge">Ethereal Wave</span>
+                        </div>
+                    </div>
+                    
+                    <div class="album-meta">
+                        <div class="meta-item">
+                            <div class="meta-label">Released</div>
+                            <div class="meta-value">September 17, 1990</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Label</div>
+                            <div class="meta-value">4AD</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Runtime</div>
+                            <div class="meta-value">37:30</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Rating</div>
+                            <div class="meta-value">4.5/5</div>
+                        </div>
+                    </div>
+                    
+                    <div class="album-description">
+                        <p><strong>About the Album:</strong> The Cocteau Twins' sixth studio album represents the peak of their dream pop sound, featuring Elizabeth Fraser's angelic vocals and Robin Guthrie's lush guitar textures. It was their final album for the 4AD label and marked a shift toward more accessible song structures.</p>
+                        
+                        <p><strong>Standout Tracks:</strong> The shimmering "Cherry-coloured Funk," the ethereal title track "Heaven or Las Vegas," and "Frou-frou Foxes in Midsummer Fires" which builds from a gentle ballad to a roaring crescendo.</p>
+                        
+                        <p><strong>Interesting Fact:</strong> The album was recorded during a tumultuous period for the band - Fraser and Guthrie were ending their romantic relationship and dealing with drug addiction. Despite this, the album has a remarkably euphoric quality. Fraser's lyrics, often indecipherable, were inspired by the birth of her daughter during the recording sessions.</p>
+                    </div>
+                </div>
+                
+                <div class="album-cover-container">
+                    <img src="Album Covers/cHeaven or las vegas.jpg" alt="Heaven or Las Vegas" class="expanded-cover">
+                </div>
+                
+                <div class="track-listing">
+                    <h4>Track Listing</h4>
+                    <ol>
+                        <li>Cherry-coloured Funk (3:12)</li>
+                        <li>Pitch the Baby (3:14)</li>
+                        <li>Iceblink Luck (3:18)</li>
+                        <li>Fifty-fifty Clown (3:10)</li>
+                        <li>Heaven or Las Vegas (4:58)</li>
+                        <li>I Wear Your Ring (3:29)</li>
+                        <li>Fotzepolitic (3:30)</li>
+                        <li>Wolf in the Breast (3:34)</li>
+                        <li>Road, River and Rail (3:21)</li>
+                        <li>Frou-frou Foxes in Midsummer Fires (5:24)</li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="album-card" data-album="bocanada" data-genres="rock,electronic">
+                <img src="Album Covers/bocanada.jpg" alt="Bocanada" class="collapsed-cover">
+                <div class="album-overlay">
+                    <button class="view-info-btn" onclick="toggleAlbum('bocanada')">
+                        <i class="fas fa-info-circle"></i> View Details
+                    </button>
+                </div>
+                
+                <button class="close-album-btn" onclick="toggleAlbum('bocanada')">
+                    <i class="fas fa-times"></i>
+                </button>
+                
+                <div class="album-info">
+                    <div class="album-header">
+                        <h2 class="album-title">Bocanada</h2>
+                        <p class="album-artist">Gustavo Cerati</p>
+                        <div class="album-genres">
+                            <span class="genre-badge">Art Rock</span>
+                            <span class="genre-badge">Electronic</span>
+                        </div>
+                    </div>
+                    
+                    <div class="album-meta">
+                        <div class="meta-item">
+                            <div class="meta-label">Released</div>
+                            <div class="meta-value">June 21, 1999</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Label</div>
+                            <div class="meta-value">BMG Argentina</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Runtime</div>
+                            <div class="meta-value">68:32</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Rating</div>
+                            <div class="meta-value">4.5/5</div>
+                        </div>
+                    </div>
+                    
+                    <div class="album-description">
+                        <p><strong>About the Album:</strong> Gustavo Cerati's second solo album after Soda Stereo's dissolution is a masterpiece of Argentine rock, blending electronic textures with art rock sophistication. The album was a critical and commercial success across Latin America.</p>
+                        
+                        <p><strong>Standout Tracks:</strong> The atmospheric opener "Tabú," the electronic-infused "Puente," and the epic "Río Babel" which showcases Cerati's guitar work.</p>
+                        
+                        <p><strong>Interesting Fact:</strong> The album was recorded in London and Buenos Aires, featuring collaborations with electronic producers and string arrangements. Cerati described the album as "a journey through different soundscapes" and it marked a significant departure from his work with Soda Stereo.</p>
+                    </div>
+                </div>
+                
+                <div class="album-cover-container">
+                    <img src="Album Covers/bocanada.jpg" alt="Bocanada" class="expanded-cover">
+                </div>
+                
+                <div class="track-listing">
+                    <h4>Track Listing</h4>
+                    <ol>
+                        <li>Tabú (4:36)</li>
+                        <li>Engaña (4:03)</li>
+                        <li>Río Babel (5:32)</li>
+                        <li>Puente (4:54)</li>
+                        <li>Paseo Inmoral (3:40)</li>
+                        <li>Verbo Carne (3:59)</li>
+                        <li>Aquí y Ahora (Sin Cambio de Plan) (3:35)</li>
+                        <li>Bocanada (5:30)</li>
+                        <li>Raíz (4:19)</li>
+                        <li>Beautiful (4:23)</li>
+                        <li>Rap de las Hormigas (5:19)</li>
+                        <li>El Rito (6:03)</li>
+                        <li>Llevo Tus Penas (4:48)</li>
+                        <li>A Merced (4:08)</li>
+                        <li>Y Si el Humo Está En Foco... (3:22)</li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="album-card" data-album="isthisit" data-genres="indie,rock">
+                <img src="Album Covers/is this it.jpg" alt="Is This It" class="collapsed-cover">
+                <div class="album-overlay">
+                    <button class="view-info-btn" onclick="toggleAlbum('isthisit')">
+                        <i class="fas fa-info-circle"></i> View Details
+                    </button>
+                </div>
+                
+                <button class="close-album-btn" onclick="toggleAlbum('isthisit')">
+                    <i class="fas fa-times"></i>
+                </button>
+                
+                <div class="album-info">
+                    <div class="album-header">
+                        <h2 class="album-title">Is This It</h2>
+                        <p class="album-artist">The Strokes</p>
+                        <div class="album-genres">
+                            <span class="genre-badge">Indie Rock</span>
+                            <span class="genre-badge">Garage Rock</span>
+                        </div>
+                    </div>
+                    
+                    <div class="album-meta">
+                        <div class="meta-item">
+                            <div class="meta-label">Released</div>
+                            <div class="meta-value">July 30, 2001</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Label</div>
+                            <div class="meta-value">RCA • Rough Trade</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Runtime</div>
+                            <div class="meta-value">36:28</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Rating</div>
+                            <div class="meta-value">4.5/5</div>
+                        </div>
+                    </div>
+                    
+                    <div class="album-description">
+                        <p><strong>About the Album:</strong> The Strokes' debut album revitalized rock music in the early 2000s with its raw, stripped-down approach and downtown New York aesthetic. Recorded for just $30,000, it became one of the most influential albums of the decade.</p>
+                        
+                        <p><strong>Standout Tracks:</strong> The iconic opener "Is This It," the driving "Last Nite," and "Someday" with its infectious melody. "Hard to Explain" perfectly captures the album's anxious energy.</p>
+                        
+                        <p><strong>Interesting Fact:</strong> The album was recorded in just three weeks at Transporterraum studio in New York. The original US cover (a gloved hand on a woman's buttocks) was considered too controversial and was replaced with a different image. The band recorded the entire album live with minimal overdubs.</p>
+                    </div>
+                </div>
+                
+                <div class="album-cover-container">
+                    <img src="Album Covers/is this it.jpg" alt="Is This It" class="expanded-cover">
+                </div>
+                
+                <div class="track-listing">
+                    <h4>Track Listing</h4>
+                    <ol>
+                        <li>Is This It (2:31)</li>
+                        <li>The Modern Age (3:28)</li>
+                        <li>Soma (2:33)</li>
+                        <li>Barely Legal (3:54)</li>
+                        <li>Someday (3:03)</li>
+                        <li>Alone, Together (3:08)</li>
+                        <li>Last Nite (3:13)</li>
+                        <li>Hard to Explain (3:44)</li>
+                        <li>New York City Cops (3:31)</li>
+                        <li>Trying Your Luck (3:22)</li>
+                        <li>Take It or Leave It (3:16)</li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="album-card" data-album="disintegration" data-genres="rock">
+                <img src="Album Covers/disintergration.jpg" alt="Disintegration" class="collapsed-cover">
+                <div class="album-overlay">
+                    <button class="view-info-btn" onclick="toggleAlbum('disintegration')">
+                        <i class="fas fa-info-circle"></i> View Details
+                    </button>
+                </div>
+                
+                <button class="close-album-btn" onclick="toggleAlbum('disintegration')">
+                    <i class="fas fa-times"></i>
+                </button>
+                
+                <div class="album-info">
+                    <div class="album-header">
+                        <h2 class="album-title">Disintegration</h2>
+                        <p class="album-artist">The Cure</p>
+                        <div class="album-genres">
+                            <span class="genre-badge">Gothic Rock</span>
+                            <span class="genre-badge">Post-Punk</span>
+                        </div>
+                    </div>
+                    
+                    <div class="album-meta">
+                        <div class="meta-item">
+                            <div class="meta-label">Released</div>
+                            <div class="meta-value">May 2, 1989</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Label</div>
+                            <div class="meta-value">Fiction • Elektra</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Runtime</div>
+                            <div class="meta-value">71:49</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Rating</div>
+                            <div class="meta-value">4.5/5</div>
+                        </div>
+                    </div>
+                    
+                    <div class="album-description">
+                        <p><strong>About the Album:</strong> The Cure's eighth studio album is considered their masterpiece, combining gothic atmosphere with pop sensibilities. Written during Robert Smith's 30th birthday crisis, the album explores themes of aging, loss, and existential dread.</p>
+                        
+                        <p><strong>Standout Tracks:</strong> The epic opener "Plainsong," the melancholic "Pictures of You," and "Lovesong" which became their biggest US hit. "Disintegration" captures the album's emotional core.</p>
+                        
+                        <p><strong>Interesting Fact:</strong> Smith wrote most of the album while under the influence of LSD. The band recorded at Hookend Manor, a reportedly haunted house. Smith initially thought the album would be a commercial failure but it became their best-selling album, reaching #3 in the UK and #12 in the US.</p>
+                    </div>
+                </div>
+                
+                <div class="album-cover-container">
+                    <img src="Album Covers/disintergration.jpg" alt="Disintegration" class="expanded-cover">
+                </div>
+                
+                <div class="track-listing">
+                    <h4>Track Listing</h4>
+                    <ol>
+                        <li>Plainsong (5:12)</li>
+                        <li>Pictures of You (7:28)</li>
+                        <li>Closedown (4:16)</li>
+                        <li>Lovesong (3:29)</li>
+                        <li>Last Dance (4:42)</li>
+                        <li>Lullaby (4:08)</li>
+                        <li>Fascination Street (5:16)</li>
+                        <li>Prayers for Rain (6:05)</li>
+                        <li>The Same Deep Water as You (9:19)</li>
+                        <li>Disintegration (8:18)</li>
+                        <li>Homesick (7:06)</li>
+                        <li>Untitled (6:30)</li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="album-card" data-album="wish" data-genres="progressive,rock">
+                <img src="Album Covers/cWish you were here.jpg" alt="Wish You Were Here" class="collapsed-cover">
+                <div class="album-overlay">
+                    <button class="view-info-btn" onclick="toggleAlbum('wish')">
+                        <i class="fas fa-info-circle"></i> View Details
+                    </button>
+                </div>
+                
+                <button class="close-album-btn" onclick="toggleAlbum('wish')">
+                    <i class="fas fa-times"></i>
+                </button>
+                
+                <div class="album-info">
+                    <div class="album-header">
+                        <h2 class="album-title">Wish You Were Here</h2>
+                        <p class="album-artist">Pink Floyd</p>
+                        <div class="album-genres">
+                            <span class="genre-badge">Progressive Rock</span>
+                            <span class="genre-badge">Art Rock</span>
+                        </div>
+                    </div>
+                    
+                    <div class="album-meta">
+                        <div class="meta-item">
+                            <div class="meta-label">Released</div>
+                            <div class="meta-value">September 12, 1975</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Label</div>
+                            <div class="meta-value">Harvest • Columbia</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Runtime</div>
+                            <div class="meta-value">44:28</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Rating</div>
+                            <div class="meta-value">5/5</div>
+                        </div>
+                    </div>
+                    
+                    <div class="album-description">
+                        <p><strong>About the Album:</strong> Pink Floyd's ninth studio album is a concept work exploring themes of absence, the music industry, and mental breakdown. Primarily a tribute to founding member Syd Barrett, it also critiques the commercial music business that had grown around the band.</p>
+                        
+                        <p><strong>Standout Tracks:</strong> The epic "Shine On You Crazy Diamond" (split across the album's opening and closing), the cynical "Welcome to the Machine," and the heartfelt title track "Wish You Were Here" with its iconic acoustic opening.</p>
+                        
+                        <p><strong>Interesting Fact:</strong> During recording, a heavyset man with shaved eyebrows and hair wandered into the studio. The band didn't recognize him until later - it was Syd Barrett, whom they hadn't seen in years. Roger Waters reportedly cried after realizing who it was. David Gilmour's wedding reception was held at Abbey Road Studios during the album's recording.</p>
+                    </div>
+                </div>
+                
+                <div class="album-cover-container">
+                    <img src="Album Covers/cWish you were here.jpg" alt="Wish You Were Here" class="expanded-cover">
+                </div>
+                
+                <div class="track-listing">
+                    <h4>Track Listing</h4>
+                    <ol>
+                        <li>Shine On You Crazy Diamond (Parts I-V) (13:30)</li>
+                        <li>Welcome to the Machine (7:30)</li>
+                        <li>Have a Cigar (5:24)</li>
+                        <li>Wish You Were Here (5:34)</li>
+                        <li>Shine On You Crazy Diamond (Parts VI-IX) (12:30)</li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="album-card" data-album="helplessness" data-genres="indie,folk">
+                <img src="Album Covers/helplessness blues.jpeg" alt="Helplessness Blues" class="collapsed-cover">
+                <div class="album-overlay">
+                    <button class="view-info-btn" onclick="toggleAlbum('helplessness')">
+                        <i class="fas fa-info-circle"></i> View Details
+                    </button>
+                </div>
+                
+                <button class="close-album-btn" onclick="toggleAlbum('helplessness')">
+                    <i class="fas fa-times"></i>
+                </button>
+                
+                <div class="album-info">
+                    <div class="album-header">
+                        <h2 class="album-title">Helplessness Blues</h2>
+                        <p class="album-artist">Fleet Foxes</p>
+                        <div class="album-genres">
+                            <span class="genre-badge">Indie Folk</span>
+                            <span class="genre-badge">Baroque Pop</span>
+                        </div>
+                    </div>
+                    
+                    <div class="album-meta">
+                        <div class="meta-item">
+                            <div class="meta-label">Released</div>
+                            <div class="meta-value">May 3, 2011</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Label</div>
+                            <div class="meta-value">Sub Pop • Bella Union</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Runtime</div>
+                            <div class="meta-value">49:57</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Rating</div>
+                            <div class="meta-value">4.5/5</div>
+                        </div>
+                    </div>
+                    
+                    <div class="album-description">
+                        <p><strong>About the Album:</strong> Fleet Foxes' second studio album expands on their folk foundations with more complex arrangements and existential themes. Recorded in multiple studios over nine months, it features intricate vocal harmonies and acoustic instrumentation.</p>
+                        
+                        <p><strong>Standout Tracks:</strong> The title track "Helplessness Blues" with its career-defining lyrics, the opening "Montezuma," and the ambitious "The Shrine/An Argument" which transitions through multiple movements.</p>
+                        
+                        <p><strong>Interesting Fact:</strong> The album was recorded in six different studios, including sessions at Avast! in Seattle and Dreamland in upstate New York. Frontman Robin Pecknold suffered from writer's block and anxiety during recording, which influenced the album's themes. The band recorded some tracks in a converted church for its natural reverb.</p>
+                    </div>
+                </div>
+                
+                <div class="album-cover-container">
+                    <img src="Album Covers/helplessness blues.jpeg" alt="Helplessness Blues" class="expanded-cover">
+                </div>
+                
+                <div class="track-listing">
+                    <h4>Track Listing</h4>
+                    <ol>
+                        <li>Montezuma (3:37)</li>
+                        <li>Bedouin Dress (4:30)</li>
+                        <li>Sim Sala Bim (3:14)</li>
+                        <li>Battery Kinzie (2:49)</li>
+                        <li>The Plains / Bitter Dancer (5:54)</li>
+                        <li>Helplessness Blues (5:03)</li>
+                        <li>The Cascades (2:08)</li>
+                        <li>Lorelai (4:25)</li>
+                        <li>Someone You'd Admire (2:29)</li>
+                        <li>The Shrine / An Argument (8:07)</li>
+                        <li>Blue Spotted Tail (3:05)</li>
+                        <li>Grown Ocean (4:36)</li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="album-card" data-album="kida" data-genres="rock,electronic">
+                <img src="Album Covers/kid a.jpeg" alt="Kid A" class="collapsed-cover">
+                <div class="album-overlay">
+                    <button class="view-info-btn" onclick="toggleAlbum('kida')">
+                        <i class="fas fa-info-circle"></i> View Details
+                    </button>
+                </div>
+                
+                <button class="close-album-btn" onclick="toggleAlbum('kida')">
+                    <i class="fas fa-times"></i>
+                </button>
+                
+                <div class="album-info">
+                    <div class="album-header">
+                        <h2 class="album-title">Kid A</h2>
+                        <p class="album-artist">Radiohead</p>
+                        <div class="album-genres">
+                            <span class="genre-badge">Art Rock</span>
+                            <span class="genre-badge">Electronic</span>
+                            <span class="genre-badge">Experimental</span>
+                        </div>
+                    </div>
+                    
+                    <div class="album-meta">
+                        <div class="meta-item">
+                            <div class="meta-label">Released</div>
+                            <div class="meta-value">October 2, 2000</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Label</div>
+                            <div class="meta-value">Parlophone • Capitol</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Runtime</div>
+                            <div class="meta-value">49:56</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Rating</div>
+                            <div class="meta-value">4/5</div>
+                        </div>
+                    </div>
+                    
+                    <div class="album-description">
+                        <p><strong>About the Album:</strong> Radiohead's fourth album marked a radical departure from their guitar-driven sound, embracing electronic textures, jazz influences, and avant-garde composition. It was a commercial risk that paid off, becoming their first US #1 album.</p>
+                        
+                        <p><strong>Standout Tracks:</strong> The eerie opener "Everything in Its Right Place," the atmospheric "How to Disappear Completely," and the electronic "Idioteque" which samples early computer music. "Motion Picture Soundtrack" provides a haunting conclusion.</p>
+                        
+                        <p><strong>Interesting Fact:</strong> The band recorded over 20 songs during sessions, splitting them between Kid A and its follow-up Amnesiac. Thom Yorke reportedly had a nervous breakdown during the OK Computer tour, which influenced the album's themes of alienation and technology. The album was leaked online months before release but still sold well.</p>
+                    </div>
+                </div>
+                
+                <div class="album-cover-container">
+                    <img src="Album Covers/kid a.jpeg" alt="Kid A" class="expanded-cover">
+                </div>
+                
+                <div class="track-listing">
+                    <h4>Track Listing</h4>
+                    <ol>
+                        <li>Everything in Its Right Place (4:11)</li>
+                        <li>Kid A (4:44)</li>
+                        <li>The National Anthem (5:51)</li>
+                        <li>How to Disappear Completely (5:56)</li>
+                        <li>Treefingers (3:42)</li>
+                        <li>Optimistic (5:16)</li>
+                        <li>In Limbo (3:31)</li>
+                        <li>Idioteque (5:09)</li>
+                        <li>Morning Bell (4:35)</li>
+                        <li>Motion Picture Soundtrack (7:01)</li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="album-card" data-album="close" data-genres="progressive">
+                <img src="Album Covers/cClose to the edge.jpg" alt="Close to the Edge" class="collapsed-cover">
+                <div class="album-overlay">
+                    <button class="view-info-btn" onclick="toggleAlbum('close')">
+                        <i class="fas fa-info-circle"></i> View Details
+                    </button>
+                </div>
+                
+                <button class="close-album-btn" onclick="toggleAlbum('close')">
+                    <i class="fas fa-times"></i>
+                </button>
+                
+                <div class="album-info">
+                    <div class="album-header">
+                        <h2 class="album-title">Close to the Edge</h2>
+                        <p class="album-artist">Yes</p>
+                        <div class="album-genres">
+                            <span class="genre-badge">Progressive Rock</span>
+                            <span class="genre-badge">Symphonic Rock</span>
+                        </div>
+                    </div>
+                    
+                    <div class="album-meta">
+                        <div class="meta-item">
+                            <div class="meta-label">Released</div>
+                            <div class="meta-value">September 13, 1972</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Label</div>
+                            <div class="meta-value">Atlantic</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Runtime</div>
+                            <div class="meta-value">37:46</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Rating</div>
+                            <div class="meta-value">4.5/5</div>
+                        </div>
+                    </div>
+                    
+                    <div class="album-description">
+                        <p><strong>About the Album:</strong> Yes's fifth studio album is considered the peak of progressive rock, featuring just three tracks including the 18-minute title suite. Inspired by Hermann Hesse's "Siddhartha," the album explores spiritual enlightenment and the balance between opposites.</p>
+                        
+                        <p><strong>Standout Tracks:</strong> The monumental "Close to the Edge" divided into four movements, the beautiful "And You and I" with its acoustic intro, and the energetic "Siberian Khatru" featuring Rick Wakeman's Minimoog synthesizer work.</p>
+                        
+                        <p><strong>Interesting Fact:</strong> The album was recorded in extreme conditions - the band rented a country house but had to move to a London studio when neighbors complained. During recording, Rick Wakeman would order curry to the studio and play his synthesizer parts with one hand while eating with the other. The album cover by Roger Dean features the band's iconic "bubble" logo for the first time.</p>
+                    </div>
+                </div>
+                
+                <div class="album-cover-container">
+                    <img src="Album Covers/cClose to the edge.jpg" alt="Close to the Edge" class="expanded-cover">
+                </div>
+                
+                <div class="track-listing">
+                    <h4>Track Listing</h4>
+                    <ol>
+                        <li>Close to the Edge (I. The Solid Time of Change, II. Total Mass Retain, III. I Get Up I Get Down, IV. Seasons of Man) (18:43)</li>
+                        <li>And You and I (I. Cord of Life, II. Eclipse, III. The Preacher the Teacher, IV. Apocalypse) (10:08)</li>
+                        <li>Siberian Khatru (8:55)</li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="album-card" data-album="direstraits" data-genres="rock">
+                <img src="Album Covers/dire straits.jpeg" alt="Dire Straits" class="collapsed-cover">
+                <div class="album-overlay">
+                    <button class="view-info-btn" onclick="toggleAlbum('direstraits')">
+                        <i class="fas fa-info-circle"></i> View Details
+                    </button>
+                </div>
+                
+                <button class="close-album-btn" onclick="toggleAlbum('direstraits')">
+                    <i class="fas fa-times"></i>
+                </button>
+                
+                <div class="album-info">
+                    <div class="album-header">
+                        <h2 class="album-title">Dire Straits</h2>
+                        <p class="album-artist">Dire Straits</p>
+                        <div class="album-genres">
+                            <span class="genre-badge">Rock</span>
+                            <span class="genre-badge">Blues Rock</span>
+                            <span class="genre-badge">Roots Rock</span>
+                        </div>
+                    </div>
+                    
+                    <div class="album-meta">
+                        <div class="meta-item">
+                            <div class="meta-label">Released</div>
+                            <div class="meta-value">October 7, 1978</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Label</div>
+                            <div class="meta-value">Vertigo • Warner Bros.</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Runtime</div>
+                            <div class="meta-value">41:14</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Rating</div>
+                            <div class="meta-value">4.5/5</div>
+                        </div>
+                    </div>
+                    
+                    <div class="album-description">
+                        <p><strong>About the Album:</strong> Dire Straits' debut album introduced Mark Knopfler's distinctive fingerpicking guitar style and literate songwriting. Recorded in just 12 days for £12,500, it became a surprise commercial success.</p>
+                        
+                        <p><strong>Standout Tracks:</strong> The iconic "Sultans of Swing" with its intricate guitar solos, the atmospheric "Down to the Waterline," and "Wild West End" which captures London life. "Water of Love" showcases their blues influences.</p>
+                        
+                        <p><strong>Interesting Fact:</strong> The album was recorded at Basing Street Studios in London. "Sultans of Swing" was originally a demo recorded at Pathway Studios for just £120. DJ Charlie Gillett played it on his radio show, leading to a record deal. The album's minimalist production was a reaction against the disco and punk trends of the late 1970s.</p>
+                    </div>
+                </div>
+                
+                <div class="album-cover-container">
+                    <img src="Album Covers/dire straits.jpeg" alt="Dire Straits" class="expanded-cover">
+                </div>
+                
+                <div class="track-listing">
+                    <h4>Track Listing</h4>
+                    <ol>
+                        <li>Down to the Waterline (3:55)</li>
+                        <li>Water of Love (5:23)</li>
+                        <li>Setting Me Up (3:18)</li>
+                        <li>Six Blade Knife (4:10)</li>
+                        <li>Southbound Again (2:58)</li>
+                        <li>Sultans of Swing (5:47)</li>
+                        <li>In the Gallery (6:16)</li>
+                        <li>Wild West End (4:42)</li>
+                        <li>Lions (5:05)</li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="album-card" data-album="velvet" data-genres="rock">
+                <img src="Album Covers/cVelvet.jpg" alt="The Velvet Underground & Nico" class="collapsed-cover">
+                <div class="album-overlay">
+                    <button class="view-info-btn" onclick="toggleAlbum('velvet')">
+                        <i class="fas fa-info-circle"></i> View Details
+                    </button>
+                </div>
+                
+                <button class="close-album-btn" onclick="toggleAlbum('velvet')">
+                    <i class="fas fa-times"></i>
+                </button>
+                
+                <div class="album-info">
+                    <div class="album-header">
+                        <h2 class="album-title">The Velvet Underground & Nico</h2>
+                        <p class="album-artist">The Velvet Underground</p>
+                        <div class="album-genres">
+                            <span class="genre-badge">Art Rock</span>
+                            <span class="genre-badge">Proto-Punk</span>
+                            <span class="genre-badge">Experimental</span>
+                        </div>
+                    </div>
+                    
+                    <div class="album-meta">
+                        <div class="meta-item">
+                            <div class="meta-label">Released</div>
+                            <div class="meta-value">March 12, 1967</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Label</div>
+                            <div class="meta-value">Verve</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Runtime</div>
+                            <div class="meta-value">48:06</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Rating</div>
+                            <div class="meta-value">4.5/5</div>
+                        </div>
+                    </div>
+                    
+                    <div class="album-description">
+                        <p><strong>About the Album:</strong> The Velvet Underground's debut, produced by Andy Warhol and featuring German singer Nico, explored taboo subjects like drug addiction, sadomasochism, and sexual deviance. Despite poor initial sales, its influence on alternative music is immeasurable.</p>
+                        
+                        <p><strong>Standout Tracks:</strong> The chaotic "Heroin" with its accelerating tempo mirroring a drug rush, the gentle "Sunday Morning" written about paranoia, and the droning "Venus in Furs" inspired by Leopold von Sacher-Masoch's novel.</p>
+                        
+                        <p><strong>Interesting Fact:</strong> Andy Warhol designed the iconic peelable banana cover. Early pressings invited buyers to "peel slowly and see" revealing a pink banana underneath. The album was recorded in just four days at Scepter Studios in New York. Brian Eno famously said: "The first Velvet Underground album only sold 10,000 copies, but everyone who bought it formed a band."</p>
+                    </div>
+                </div>
+                
+                <div class="album-cover-container">
+                    <img src="Album Covers/cVelvet.jpg " alt="The Velvet Underground & Nico" class="expanded-cover">
+                </div>
+                
+                <div class="track-listing">
+                    <h4>Track Listing</h4>
+                    <ol>
+                        <li>Sunday Morning (2:54)</li>
+                        <li>I'm Waiting for the Man (4:39)</li>
+                        <li>Femme Fatale (2:38)</li>
+                        <li>Venus in Furs (5:12)</li>
+                        <li>Run Run Run (4:22)</li>
+                        <li>All Tomorrow's Parties (6:00)</li>
+                        <li>Heroin (7:12)</li>
+                        <li>There She Goes Again (2:04)</li>
+                        <li>I'll Be Your Mirror (2:14)</li>
+                        <li>The Black Angel's Death Song (3:11)</li>
+                        <li>European Son (7:46)</li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="album-card" data-album="remain" data-genres="rock">
+                <img src="Album Covers/cRemain in light.jpg" alt="Remain in Light" class="collapsed-cover">
+                <div class="album-overlay">
+                    <button class="view-info-btn" onclick="toggleAlbum('remain')">
+                        <i class="fas fa-info-circle"></i> View Details
+                    </button>
+                </div>
+                
+                <button class="close-album-btn" onclick="toggleAlbum('remain')">
+                    <i class="fas fa-times"></i>
+                </button>
+                
+                <div class="album-info">
+                    <div class="album-header">
+                        <h2 class="album-title">Remain in Light</h2>
+                        <p class="album-artist">Talking Heads</p>
+                        <div class="album-genres">
+                            <span class="genre-badge">New Wave</span>
+                            <span class="genre-badge">Art Rock</span>
+                            <span class="genre-badge">Funk</span>
+                        </div>
+                    </div>
+                    
+                    <div class="album-meta">
+                        <div class="meta-item">
+                            <div class="meta-label">Released</div>
+                            <div class="meta-value">October 8, 1980</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Label</div>
+                            <div class="meta-value">Sire</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Runtime</div>
+                            <div class="meta-value">40:10</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Rating</div>
+                            <div class="meta-value">4.5/5</div>
+                        </div>
+                    </div>
+                    
+                    <div class="album-description">
+                        <p><strong>About the Album:</strong> Talking Heads' fourth studio album represents their full embrace of African polyrhythms and funk, combined with Brian Eno's experimental production techniques. The album was recorded using a unique "building blocks" approach where rhythms were recorded first, with melodies and lyrics added later.</p>
+                        
+                        <p><strong>Standout Tracks:</strong> The hypnotic "Once in a Lifetime" with its iconic spoken-word verses, the dense polyrhythms of "The Great Curve," and the funky yet anxious "Crosseyed and Painless."</p>
+                        
+                        <p><strong>Interesting Fact:</strong> The band recorded most of the album in the Bahamas to escape distractions. David Byrne wrote lyrics by recording improvisations and later transcribing them. During the "Remain in Light" tour, the band expanded to nine members including additional percussionists and backup singers, creating one of the most celebrated live acts of the era.</p>
+                    </div>
+                </div>
+                
+                <div class="album-cover-container">
+                    <img src="Album Covers/cRemain in light.jpg" alt="Remain in Light" class="expanded-cover">
+                </div>
+                
+                <div class="track-listing">
+                    <h4>Track Listing</h4>
+                    <ol>
+                        <li>Born Under Punches (The Heat Goes On) (5:46)</li>
+                        <li>Crosseyed and Painless (4:45)</li>
+                        <li>The Great Curve (6:28)</li>
+                        <li>Once in a Lifetime (4:19)</li>
+                        <li>Houses in Motion (4:30)</li>
+                        <li>Seen and Not Seen (3:20)</li>
+                        <li>Listening Wind (4:42)</li>
+                        <li>The Overload (6:00)</li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="album-card" data-album="rumours" data-genres="rock">
+                <img src="Album Covers/rumours.jpeg" alt="Rumours" class="collapsed-cover">
+                <div class="album-overlay">
+                    <button class="view-info-btn" onclick="toggleAlbum('rumours')">
+                        <i class="fas fa-info-circle"></i> View Details
+                    </button>
+                </div>
+                
+                <button class="close-album-btn" onclick="toggleAlbum('rumours')">
+                    <i class="fas fa-times"></i>
+                </button>
+                
+                <div class="album-info">
+                    <div class="album-header">
+                        <h2 class="album-title">Rumours</h2>
+                        <p class="album-artist">Fleetwood Mac</p>
+                        <div class="album-genres">
+                            <span class="genre-badge">Soft Rock</span>
+                            <span class="genre-badge">Pop Rock</span>
+                        </div>
+                    </div>
+                    
+                    <div class="album-meta">
+                        <div class="meta-item">
+                            <div class="meta-label">Released</div>
+                            <div class="meta-value">February 4, 1977</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Label</div>
+                            <div class="meta-value">Warner Bros.</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Runtime</div>
+                            <div class="meta-value">39:43</div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="meta-label">Rating</div>
+                            <div class="meta-value">4.5/5</div>
+                        </div>
+                    </div>
+                    
+                    <div class="album-description">
+                        <p><strong>About the Album:</strong> Fleetwood Mac's eleventh studio album was recorded during intense interpersonal conflicts within the band, with two couples breaking up. This turmoil fueled the songwriting, resulting in one of the best-selling albums of all time.</p>
+                        
+                        <p><strong>Standout Tracks:</strong> The breakup anthem "Go Your Own Way," the atmospheric "Dreams" (Stevie Nicks' only #1 hit), and the haunting "The Chain." "Don't Stop" became an optimistic anthem despite the band's troubles.</p>
+                        
+                        <p><strong>Interesting Fact:</strong> The album cost over $1 million to record (a huge sum in 1976). The band recorded at the Record Plant in Sausalito, where they occupied three separate studios to avoid each other. "Silver Springs" was cut from the album due to length but became a beloved B-side. The album has sold over 40 million copies worldwide.</p>
+                    </div>
+                </div>
+                
+                <div class="album-cover-container">
+                    <img src="Album Covers/rumours.jpeg" alt="Rumours" class="expanded-cover">
+                </div>
+                
+                <div class="track-listing">
+                    <h4>Track Listing</h4>
+                    <ol>
+                        <li>Second Hand News (2:43)</li>
+                        <li>Dreams (4:14)</li>
+                        <li>Never Going Back Again (2:02)</li>
+                        <li>Don't Stop (3:11)</li>
+                        <li>Go Your Own Way (3:38)</li>
+                        <li>Songbird (3:20)</li>
+                        <li>The Chain (4:28)</li>
+                        <li>You Make Loving Fun (3:31)</li>
+                        <li>I Don't Want to Know (3:11)</li>
+                        <li>Oh Daddy (3:54)</li>
+                        <li>Gold Dust Woman (4:51)</li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="album-card" data-album="newabnormal" data-genres="indie,rock">
+    <img src="Album Covers/The New Abnormal.jpg" alt="The New Abnormal" class="collapsed-cover">
+    <div class="album-overlay">
+        <button class="view-info-btn" onclick="toggleAlbum('newabnormal')">
+            <i class="fas fa-info-circle"></i> View Details
+        </button>
+    </div>
+    
+    <button class="close-album-btn" onclick="toggleAlbum('newabnormal')">
+        <i class="fas fa-times"></i>
+    </button>
+    
+    <div class="album-info">
+        <div class="album-header">
+            <h2 class="album-title">The New Abnormal</h2>
+            <p class="album-artist">The Strokes</p>
+            <div class="album-genres">
+                <span class="genre-badge">Indie Rock</span>
+                <span class="genre-badge">Post-Punk Revival</span>
+            </div>
+        </div>
+        
+        <div class="album-meta">
+            <div class="meta-item">
+                <div class="meta-label">Released</div>
+                <div class="meta-value">April 10, 2020</div>
+            </div>
+            <div class="meta-item">
+                <div class="meta-label">Label</div>
+                <div class="meta-value">RCA • Cult</div>
+            </div>
+            <div class="meta-item">
+                <div class="meta-label">Runtime</div>
+                <div class="meta-value">45:07</div>
+            </div>
+            <div class="meta-item">
+                <div class="meta-label">Rating</div>
+                <div class="meta-value">4.0/5</div>
+            </div>
+        </div>
+        
+        <div class="album-description">
+            <p><strong>About the Album:</strong> The Strokes' sixth studio album marked a return to form after a seven-year hiatus, winning the Grammy Award for Best Rock Album in 2021. The album combines their classic garage rock sound with 80s new wave influences and more experimental production.</p>
+            
+            <p><strong>Standout Tracks:</strong> The melancholic opener "The Adults Are Talking," the energetic "Bad Decisions" (which samples Billy Idol's "Dancing with Myself"), and the epic "Ode to the Mets" which closes the album. "Selfless" showcases Julian Casablancas' improved vocal range.</p>
+            
+            <p><strong>Interesting Fact:</strong> The album cover features "Bird on Money" by American artist Jean-Michel Basquiat, making it the first time a Basquiat painting has been licensed for an album cover. The band recorded at Shangri-La Studios in Malibu, the same studio used by Bob Dylan and The Band in the 1970s.</p>
+        </div>
+    </div>
+    
+    <div class="album-cover-container">
+        <img src="Album Covers/The New Abnormal.jpg" alt="The New Abnormal" class="expanded-cover">
+    </div>
+    
+    <div class="track-listing">
+        <h4>Track Listing</h4>
+        <ol>
+            <li>The Adults Are Talking (5:09)</li>
+            <li>Selfless (3:42)</li>
+            <li>Brooklyn Bridge to Chorus (3:55)</li>
+            <li>Bad Decisions (4:53)</li>
+            <li>Eternal Summer (6:15)</li>
+            <li>At the Door (5:10)</li>
+            <li>Why Are Sundays So Depressing (4:35)</li>
+            <li>Not the Same Anymore (5:37)</li>
+            <li>Ode to the Mets (5:51)</li>
+        </ol>
+    </div>
+</div>
+        </div>
+        
+        <div class="add-albums-message">
+            <p><i class="fas fa-plus-circle" style="color: #9c8c7c; margin-right: 0.5rem;"></i>
+            More albums will be added soon.</p>
+        </div>
+    </section>
+
+<section class="collection-section">
+    <h2 class="collection-title">About This Project</h2>
+    <p>This website shows a collection of well-known albums from different genres and time periods. Each album card can be opened to see its release date, track list, and a few interesting facts. The project is meant to be an easy reference for music lovers and a simple example of how album information can be displayed clearly and neatly.</p>
+</section>
+
+    <footer>
+        <div class="footer-content">
+            
+            
+            <div class="contact-links">
+                <a href="mailto:music@AlbumAutopsies.com">
+                    <i class="fas fa-envelope"></i> Email
+                </a>
+                <a href="#">
+                    <i class="fab fa-spotify"></i> Spotify
+                </a>
+                <a href="#">
+                    <i class="fab fa-lastfm"></i> Last.fm
+                </a>
+            </div>
+            
+            <p class="copyright">
+                © 2025 WikiAlbums. A sample project about music information.<br>
+                Album artwork used under fair use for educational purposes.
+            </p>
+        </div>
+    </footer>
+
+    <script src="collection.js"></script>
+</body>
+</html>
